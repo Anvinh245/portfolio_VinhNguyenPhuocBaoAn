@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Vĩnh Nguyễn Phước Bảo An</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">An.dev</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="icons">
+        <i class='bx bx-moon' id="theme-toggle"></i>
+        <i class='bx bx-menu' id="menu-toggle"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section fade-in">
+    <img src="assets/img/image.png" alt="Avatar của Bảo An" class="avatar" />
+    <h1>Xin chào, mình là <span class="highlight">Vĩnh Nguyễn Phước Bảo An</span></h1>
+    <p>Frontend Developer | UI/UX Lover</p>
+  </section>
+
+  <!-- ABOUT -->
+  <main class="content-wrapper">
+    <section id="about" class="about-section fade-in">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <div class="about-info">
+          <p>
+            Xin chào 👋 Mình là <strong>Vĩnh Nguyễn Phước Bảo An</strong>, một <strong>Frontend Developer</strong> đam mê xây dựng những giao diện web đẹp mắt và mang lại trải nghiệm tốt nhất cho người dùng.
+          </p>
+          <p>
+            Mình có nền tảng vững về HTML, CSS, JavaScript và đang học thêm React để phát triển ứng dụng web chuyên nghiệp. Mục tiêu của mình là được áp dụng kiến thức vào các dự án thực tế.
+          </p>
+          <ul>
+            <li><strong>📍 Địa điểm:</strong> TP. Hồ Chí Minh</li>
+            <li><strong>🎓 Học vấn:</strong> Kỹ Thuật Phần Mềm – Đại học Văn Lang</li>
+            <li><strong>💻 Kinh nghiệm:</strong> Dự án cá nhân, Portfolio, Weather App, Todo App.</li>
+          </ul>
+        </div>
+        <div class="about-skills">
+          <h3>Kỹ năng</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section fade-in">
+      <h2>My Projects</h2>
+      <div class="project-list">
+        
+        <div class="project-card">
+          <img src="assets/img/project.image/profile.png" alt="Portfolio project" />
+          <h3>Portfolio Cá Nhân</h3>
+          <p>Website giới thiệu bản thân, kỹ năng và dự án – chính là trang bạn đang xem.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Anvinh245/portfolio" target="_blank" class="btn-link"><i class='bx bxl-github'></i> Code</a>
+            <a href="https://anvinh245.github.io/portfolio" target="_blank" class="btn-link"><i class='bx bx-link-external'></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="assets/img/projects/weather.png" alt="Weather App" />
+          <h3>Weather App</h3>
+          <p>Ứng dụng xem thời tiết theo thành phố, dùng API OpenWeatherMap.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Anvinh245/weather-app" target="_blank" class="btn-link"><i class='bx bxl-github'></i> Code</a>
+            <a href="https://anvinh245.github.io/weather-app" target="_blank" class="btn-link"><i class='bx bx-link-external'></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="assets/img/projects/todo.png" alt="Todo App" />
+          <h3>Todo App</h3>
+          <p>Ứng dụng quản lý công việc: thêm, xóa, đánh dấu hoàn thành.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/Anvinh245/todo-app" target="_blank" class="btn-link"><i class='bx bxl-github'></i> Code</a>
+            <a href="https://anvinh245.github.io/todo-app" target="_blank" class="btn-link"><i class='bx bx-link-external'></i> Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT -->
+  <footer id="contact" class="contact-section fade-in">
+    <h2>Get In Touch</h2>
+    <p>Nếu bạn muốn hợp tác hay trao đổi thêm, hãy liên hệ với mình nhé!</p>
+
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Tên của bạn" required />
+      <input type="email" id="email" placeholder="Email của bạn" required />
+      <textarea id="message" rows="4" placeholder="Lời nhắn..." required></textarea>
+      <button type="submit">Gửi</button>
+    </form>
+
+    <div class="contact-links">
+      <a href="mailto:baoanvnp2004@gmail.com"><i class='bx bxl-gmail'></i> baoanvnp2004@gmail.com</a>
+      <a href="https://github.com/Anvinh245" target="_blank"><i class='bx bxl-github'></i> github.com/Anvinh245</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
